@@ -1,0 +1,22 @@
+{
+  "name": "redline-pickup",
+  "version": "0.1.0",
+  "description": "Turn a marked-up PDF or photo of redlines into a numbered pickup list a drafter can work through and check off: every markup, where it is, what to change, and what needs a question back to the engineer.",
+  "author": {
+    "name": "Ray Banks"
+  },
+  "license": "MIT",
+  "keywords": [
+    "redlines",
+    "markups",
+    "pdf markup",
+    "drafting",
+    "cad",
+    "pickup list",
+    "engineer comments",
+    "bluebeam",
+    "revision cloud",
+    "drawing changes"
+  ],
+  "homepage": "https://redlinecadservices.com"
+}

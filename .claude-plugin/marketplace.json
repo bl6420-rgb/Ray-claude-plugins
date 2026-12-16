@@ -1,0 +1,36 @@
+{
+  "name": "ray-claude-plugins",
+  "owner": {
+    "name": "Ray Banks"
+  },
+  "plugins": [
+    {
+      "name": "drawing-set-qc",
+      "source": "./plugins/drawing-set-qc",
+      "description": "Check a drawing set before you issue it: title blocks, sheet numbers, revisions, the drawing index and cross-references. Upload the PDFs or paste the sheet list and get a punch list of what to fix, sheet by sheet. For drafters, designers and engineers."
+    },
+    {
+      "name": "redline-pickup",
+      "source": "./plugins/redline-pickup",
+      "description": "Turn a marked-up PDF or photo of redlines into a numbered pickup list a drafter can work through and check off: every markup, where it is, what to change, and what needs a question back to the engineer."
+    },
+    {
+      "name": "spanish-for-customers",
+      "source": "./plugins/spanish-for-customers",
+      "description": "Write to Spanish-speaking customers in natural US Spanish: texts, signs, estimates, appointment reminders, review replies and flyers. Paste your English and get Spanish that reads like a person wrote it, plus the English back so you know what it says. For small businesses in the US."
+    },
+    {
+      "name": "job-estimate-writer",
+      "source": "./plugins/job-estimate-writer",
+      "description": "Write a clear, professional estimate or quote for a trade or home service job from your rough notes: scope, line items, totals worked out for you, what is not included, payment terms and how long the price holds. In English, Spanish or both."
+    },
+    {
+      "name": "cad-command-coach",
+      "source": "./plugins/cad-command-coach",
+      "description": "Fast, exact answers for AutoCAD users: which command to use, the steps and options, the system variable to change, and how to fix the thing that just broke (missing xrefs, wrong scale, text that will not plot, frozen layers, huge file size). Not affiliated with Autodesk."
+    }
+  ],
+  "metadata": {
+    "description": "Five small, free Claude plugins by Ray Banks for drafters, tradespeople and small businesses: drawing set QC, redline pickup, Spanish for customers, job estimates and AutoCAD help."
+  }
+}

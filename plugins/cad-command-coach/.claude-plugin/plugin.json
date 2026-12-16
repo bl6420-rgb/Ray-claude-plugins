@@ -1,0 +1,23 @@
+{
+  "name": "cad-command-coach",
+  "version": "0.1.0",
+  "description": "Fast, exact answers for AutoCAD users: which command to use, the steps and options, the system variable to change, and how to fix the thing that just broke (missing xrefs, wrong scale, text that will not plot, frozen layers, huge file size). Not affiliated with Autodesk.",
+  "author": {
+    "name": "Ray Banks"
+  },
+  "license": "MIT",
+  "keywords": [
+    "autocad",
+    "cad",
+    "drafting",
+    "commands",
+    "system variables",
+    "xref",
+    "layers",
+    "plotting",
+    "annotation scale",
+    "dwg",
+    "troubleshooting"
+  ],
+  "homepage": "https://redlinecadservices.com"
+}
