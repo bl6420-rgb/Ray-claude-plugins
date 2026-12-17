@@ -1,7 +1,7 @@
 {
   "name": "drawing-set-qc",
-  "version": "0.1.0",
-  "description": "Check a drawing set before you issue it: title blocks, sheet numbers, revisions, the drawing index and cross-references. Upload the PDFs or paste the sheet list and get a punch list of what to fix, sheet by sheet. For drafters, designers and engineers.",
+  "version": "0.1.1",
+  "description": "Check a drawing set before you issue it: title blocks, sheet numbers, revisions, the drawing index and cross-references. Upload the PDFs or paste the sheet list and get a punch list of what to fix, sheet by sheet. For drafters, designers and engineers. Made by a drafter with 12+ years of production drafting (Redline CAD Services).",
   "author": {
     "name": "Ray Banks"
   },

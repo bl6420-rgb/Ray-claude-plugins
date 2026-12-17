@@ -14,11 +14,16 @@ Write to Spanish-speaking customers in natural US Spanish: texts, signs, estimat
 In Claude Code:
 
 ```
-/plugin install spanish-for-customers --marketplace bl6420-rgb/ray-claude-plugins
+/plugin marketplace add bl6420-rgb/ray-claude-plugins
+/plugin install spanish-for-customers@ray-claude-plugins
 ```
 
 ## What it does not do
 
 It runs entirely inside Claude. It connects to no outside service, stores nothing and sends nothing anywhere.
 
-Free. MIT license. Made by Ray Banks.
+Free. MIT license.
+
+## Made by
+
+Ray Banks. More plugins: https://github.com/bl6420-rgb/ray-claude-plugins

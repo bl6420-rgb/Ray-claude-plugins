@@ -1,6 +1,6 @@
 {
   "name": "job-estimate-writer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Write a clear, professional estimate or quote for a trade or home service job from your rough notes: scope, line items, totals worked out for you, what is not included, payment terms and how long the price holds. In English, Spanish or both.",
   "author": {
     "name": "Ray Banks"

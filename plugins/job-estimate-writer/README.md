@@ -14,11 +14,16 @@ Write a clear, professional estimate or quote for a trade or home service job fr
 In Claude Code:
 
 ```
-/plugin install job-estimate-writer --marketplace bl6420-rgb/ray-claude-plugins
+/plugin marketplace add bl6420-rgb/ray-claude-plugins
+/plugin install job-estimate-writer@ray-claude-plugins
 ```
 
 ## What it does not do
 
 It runs entirely inside Claude. It connects to no outside service, stores nothing and sends nothing anywhere.
 
-Free. MIT license. Made by Ray Banks.
+Free. MIT license.
+
+## Made by
+
+Ray Banks. More plugins: https://github.com/bl6420-rgb/ray-claude-plugins
